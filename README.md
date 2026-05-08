@@ -6,5 +6,5 @@ The datasets used in this study are publicly available HCP and CHCP datasets.
 
 The framework consists of:
 
-- **TADM.py** – Temporal Attention Diffusion Model (TADM) for extracting subject-specific latent temporal representations from rs-fMRI signals.
-- **CGAN - Copy.py** – Conditional GAN (CGAN) refinement framework for improving predicted activation maps using adversarial learning in PCA space.
+- **Updated_TADM.py** – Temporal Attention Diffusion Model (TADM) for extracting subject-specific latent temporal representations from rs-fMRI signals.
+- **Updated_CGAN.py** – Conditional GAN (CGAN) refinement framework for improving predicted activation maps using adversarial learning in PCA space.
